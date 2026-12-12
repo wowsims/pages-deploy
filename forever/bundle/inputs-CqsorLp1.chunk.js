@@ -1,0 +1,1 @@
+import{Pt as e}from"./spec_entry-Cw4szQdI.entry.js";import{yc as t}from"./ReleaseInfo-eMLrfWNR.chunk.js";import{w as n}from"./factory-DRnN4wKQ.chunk.js";var r=()=>e({fieldName:`armor`,label:`Inner Fire`,values:[{value:t.NoArmor,tooltip:`No Inner Fire`},{actionId:n.fromSpellId(10952),value:t.InnerFire}]});export{r as t};
